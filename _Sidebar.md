@@ -1,5 +1,5 @@
 <details>
-  <summary>[Home](home)</summary>
+  <summary>Section 1</summary>
   
   [test](test)
 </details>
